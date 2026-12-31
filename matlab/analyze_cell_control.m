@@ -1,4 +1,4 @@
-%% CC-NODE State-Space Verification & MIMO Singular Value Analysis
+%% CC-NODE State-Space Verification & MIMO Singular Value Analysis (Result 3)
 clear; clc; close all;
 
 script_dir = fileparts(mfilename('fullpath'));
@@ -28,8 +28,13 @@ for f_idx = 1:numel(mat_files)
 
     sys = ss(A, B, C, D);
     poles = eig(sys);
-    fprintf('\n=== %s ===\n', base_name);
+    fprintf('\n==================================================\n');
+    fprintf('SYSTEM: %s\n', base_name);
     fprintf('Max Re(pole) = %.4f (Hurwitz stable: %d)\n', max(real(poles)), all(real(poles) < 0));
+    disp('State Matrix A (Learned Gene Jacobian):');
+    disp(round(A, 3));
+    disp('Input Matrix B (Therapeutic Target Susceptibility):');
+    disp(round(B, 3));
 
     if isfield(data, 'gene_names')
         gnames = cellstr(data.gene_names);
@@ -76,12 +81,12 @@ for f_idx = 1:numel(mat_files)
     subplot(2, 2, 1);
     pzmap(sys);
     grid on;
-    title([clean_name ' - Pole-Zero Map']);
+    title([clean_name ' - Pole-Zero Map (Re < 0)']);
 
     subplot(2, 2, 2);
     sigma(sys);
     grid on;
-    title('MIMO Singular Values (Frequency Response)');
+    title('MIMO Bode Magnitude (Low-Pass Noise Rejection)');
 
     subplot(2, 2, 3);
     step(sys_top2, 10);
