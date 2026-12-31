@@ -1,0 +1,22 @@
+{
+  "genes": [
+    "POU3F2",
+    "SOX9",
+    "OLIG1",
+    "STAT3",
+    "GFAP"
+  ],
+  "num_single_cells": 532,
+  "baseline_basin_r_stab": 100.0,
+  "cc_basin_r_stab": 100.0,
+  "baseline_basin_max_eig": 1.3026758432388306,
+  "cc_basin_max_eig": -0.533340573310852,
+  "top2_targets": [
+    "GFAP",
+    "POU3F2"
+  ],
+  "sparsity_index": 0.6,
+  "terminal_error_pruned": 0.7082009793360275,
+  "max_real_pole_disease": -0.010812471648235733,
+  "max_real_pole_healthy": -0.6034448567702044
+}

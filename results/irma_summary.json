@@ -1,0 +1,24 @@
+{
+  "genes": [
+    "CBF1",
+    "GAL4",
+    "SWI5",
+    "GAL80",
+    "ASH1"
+  ],
+  "baseline_off_nrmse": 0.09962460807254757,
+  "cc_off_nrmse": 0.07017172706224707,
+  "baseline_on_cross_nrmse": 0.3371105285934161,
+  "cc_on_cross_nrmse": 0.34997173614571137,
+  "baseline_r_stab": 100.0,
+  "cc_r_stab": 100.0,
+  "baseline_max_eig": -0.022818714380264282,
+  "cc_max_eig": -0.32654279470443726,
+  "signed_edge_agreement": 0.5714285714285714,
+  "top2_targets": [
+    "ASH1",
+    "GAL80"
+  ],
+  "sparsity_index": 0.6,
+  "terminal_error_pruned": 0.000263495480034707
+}

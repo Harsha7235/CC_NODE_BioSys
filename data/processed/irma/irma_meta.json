@@ -1,0 +1,17 @@
+{
+  "gene_names": [
+    "CBF1",
+    "GAL4",
+    "SWI5",
+    "GAL80",
+    "ASH1"
+  ],
+  "switch_on_shape": [
+    16,
+    5
+  ],
+  "switch_off_shape": [
+    21,
+    5
+  ]
+}

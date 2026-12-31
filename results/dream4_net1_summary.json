@@ -1,0 +1,23 @@
+{
+  "network_id": 1,
+  "variant": "noisy",
+  "baseline_train_nrmse": 0.29181237383176584,
+  "baseline_test_nrmse": 0.9864350489509799,
+  "baseline_r_stab_pct": 100.0,
+  "baseline_max_sym_eig": 0.15662598609924316,
+  "cc_train_nrmse": 0.24548855665611227,
+  "cc_test_nrmse": 0.6158774244228996,
+  "cc_r_stab_pct": 100.0,
+  "cc_max_sym_eig": -0.347438782453537,
+  "max_real_pole_A": -0.9038402533309466,
+  "top2_targets_0based": [
+    0,
+    4
+  ],
+  "top2_gene_names": [
+    "fis",
+    "mtlR"
+  ],
+  "sparsity_index": 0.8,
+  "terminal_error_pruned": 0.15002222931857181
+}

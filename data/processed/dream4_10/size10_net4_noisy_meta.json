@@ -1,0 +1,34 @@
+{
+  "network_id": 4,
+  "variant": "noisy",
+  "gene_ids": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "G9",
+    "G10"
+  ],
+  "gene_names": [
+    "YCL067C",
+    "YHR084W",
+    "YDR146C",
+    "YLR013W",
+    "YDR421W",
+    "YGL035C",
+    "YKL109W",
+    "YGL209W",
+    "YPL177C",
+    "YMR042W"
+  ],
+  "shape_trajectories": [
+    5,
+    21,
+    10
+  ],
+  "num_true_edges": 13
+}

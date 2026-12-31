@@ -1,0 +1,23 @@
+{
+  "network_id": 3,
+  "variant": "noisy",
+  "baseline_train_nrmse": 0.3032878388115309,
+  "baseline_test_nrmse": 0.7545016631748345,
+  "baseline_r_stab_pct": 87.5,
+  "baseline_max_sym_eig": 0.14013107120990753,
+  "cc_train_nrmse": 0.28640891226400933,
+  "cc_test_nrmse": 0.5188783544081367,
+  "cc_r_stab_pct": 100.0,
+  "cc_max_sym_eig": -0.3313705325126648,
+  "max_real_pole_A": -0.7724294824975477,
+  "top2_targets_0based": [
+    7,
+    9
+  ],
+  "top2_gene_names": [
+    "YJR147W",
+    "YOR363C"
+  ],
+  "sparsity_index": 0.8,
+  "terminal_error_pruned": 0.37413776103043217
+}

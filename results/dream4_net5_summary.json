@@ -1,0 +1,23 @@
+{
+  "network_id": 5,
+  "variant": "noisy",
+  "baseline_train_nrmse": 0.36154274477234577,
+  "baseline_test_nrmse": 4.5286751933089455,
+  "baseline_r_stab_pct": 22.499999403953552,
+  "baseline_max_sym_eig": 0.2677006721496582,
+  "cc_train_nrmse": 0.35453013413719514,
+  "cc_test_nrmse": 0.4772434967011654,
+  "cc_r_stab_pct": 100.0,
+  "cc_max_sym_eig": -0.2826250195503235,
+  "max_real_pole_A": -0.3644712690976479,
+  "top2_targets_0based": [
+    0,
+    5
+  ],
+  "top2_gene_names": [
+    "YGL162W",
+    "YPR104C"
+  ],
+  "sparsity_index": 0.8,
+  "terminal_error_pruned": 0.7900568262018769
+}

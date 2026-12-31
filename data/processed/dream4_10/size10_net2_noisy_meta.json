@@ -1,0 +1,34 @@
+{
+  "network_id": 2,
+  "variant": "noisy",
+  "gene_ids": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7",
+    "G8",
+    "G9",
+    "G10"
+  ],
+  "gene_names": [
+    "cspA",
+    "hns",
+    "gadE",
+    "gadW",
+    "gadX",
+    "gutM",
+    "srlR",
+    "leuO",
+    "torR",
+    "ydeO"
+  ],
+  "shape_trajectories": [
+    5,
+    21,
+    10
+  ],
+  "num_true_edges": 16
+}
